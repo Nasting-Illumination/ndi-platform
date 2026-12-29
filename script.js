@@ -1,20 +1,22 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector(".primary-nav");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-  menuToggle.setAttribute("aria-expanded", String(!isOpen));
-  menuToggle.querySelector(".sr-only").textContent = isOpen ? "Open navigation" : "Close navigation";
-  primaryNav.classList.toggle("is-open", !isOpen);
-});
+if (menuToggle && primaryNav) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    menuToggle.querySelector(".sr-only").textContent = isOpen ? "Open navigation" : "Close navigation";
+    primaryNav.classList.toggle("is-open", !isOpen);
+  });
 
-primaryNav.addEventListener("click", (event) => {
-  if (event.target.closest("a")) {
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.querySelector(".sr-only").textContent = "Open navigation";
-    primaryNav.classList.remove("is-open");
-  }
-});
+  primaryNav.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.querySelector(".sr-only").textContent = "Open navigation";
+      primaryNav.classList.remove("is-open");
+    }
+  });
+}
 
 const accountTabs = document.querySelectorAll(".account-tab");
 const accountForms = document.querySelectorAll(".account-form");
@@ -55,4 +57,6 @@ if (contactForm) {
   });
 }
 
-document.querySelector("#current-year").textContent = new Date().getFullYear();
+document.querySelectorAll(".current-year, #current-year").forEach((year) => {
+  year.textContent = new Date().getFullYear();
+});

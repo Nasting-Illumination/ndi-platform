@@ -14,9 +14,13 @@ The intended public URL is <https://nastingbise-sys.github.io/ndi-platform/>. Gi
 .
 ├── .github/workflows/pages.yml  # GitHub Pages build and deployment
 ├── assets/favicon.svg           # NDI browser icon
+├── accessibility.html           # Accessibility statement
+├── account-provider.js           # Future authentication boundary (not connected)
 ├── index.html                   # Accessible single-page website
+├── privacy.html                 # Website privacy notice
 ├── script.js                    # Navigation and account prototype behavior
-└── styles.css                   # Responsive visual system
+├── styles.css                   # Responsive visual system
+└── terms.html                   # Website terms
 ```
 
 ## Run locally
@@ -36,6 +40,7 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 - Digital product catalogue previews with descriptions and future price/download fields; no checkout or downloads are active.
 - Portfolio project cards with explicit development status.
 - Contact interface preview that validates demonstration enquiries locally without sending or storing data.
+- Privacy, website terms, and accessibility information pages.
 - Accessible mobile navigation, skip link, keyboard focus states, and reduced-motion support.
 - Account registration and sign-in are clearly marked **prototype only**. Forms do not send, save, authenticate, or retain information.
 - Future project, resource, and contact functionality is explicitly identified as in development or **Coming Soon**.
@@ -52,6 +57,6 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 
 - The account interface has no backend, authentication, or data storage.
 - `account-provider.js` defines a future Firebase-ready account boundary but intentionally performs no authentication.
-- Contact channels and support workflows have not yet been provided or connected.
+- No contact recipient or delivery workflow has been configured; the contact form remains a non-sending demonstration.
 - The Learning Hub, downloadable products, and portfolio case studies are not yet published.
 - Service availability and outcomes are not guaranteed; discuss scope and details before making commitments.
