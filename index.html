@@ -8,7 +8,7 @@
     <title>Nasting Divine Illumination — Purpose into Practice</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js?v=2" defer></script>
+    <script src="script.js?v=3" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -232,18 +232,19 @@
           </div>
           <div class="contact-copy">
             <p>Tell us what you're working toward. We welcome genuine opportunities, but we review the details before making commitments.</p>
-            <form class="contact-form" id="contact-form">
+            <form class="contact-form" id="contact-form" hidden>
               <label for="contact-name">Name</label>
               <input id="contact-name" name="name" type="text" autocomplete="name" required>
               <label for="contact-email">Email</label>
               <input id="contact-email" name="email" type="email" autocomplete="email" required>
               <label for="contact-message">How can NDI help?</label>
               <textarea id="contact-message" name="message" rows="4" required></textarea>
-              <button class="button button-light" type="submit">Prepare demo enquiry <span aria-hidden="true">↗</span></button>
+              <button class="button button-light" type="submit">Prepare email enquiry <span aria-hidden="true">↗</span></button>
               <p class="contact-status" aria-live="polite"></p>
+              <a class="contact-email-draft" id="contact-email-draft" hidden>Review the prepared email in your email app <span aria-hidden="true">↗</span></a>
             </form>
-            <p class="contact-note">This preview validates the interface only. It does not send or store enquiries.</p>
-            <span class="coming-soon coming-soon-light">Support integration — Coming Soon</span>
+            <p class="contact-note">Your email app opens with a draft for you to review and send. This website does not receive or save the enquiry. You can also email <a href="mailto:nastingbise@gmail.com">nastingbise@gmail.com</a> directly.</p>
+            <span class="coming-soon coming-soon-light">Support ticketing — Coming Soon</span>
           </div>
         </div>
       </section>

@@ -181,6 +181,7 @@ h1 em, h2 em { color: #668047; font-family: var(--serif); font-weight: 400; }
 .contact-copy p { color: #e1e8df; font: 400 21px/1.45 var(--serif); }
 .contact-copy .contact-note { margin-bottom: 20px; color: #b4c3b8; font: 400 12px/1.8 var(--sans); }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 12px; margin: 24px 0 12px; }
+.contact-form[hidden] { display: none; }
 .contact-form label { grid-column: span 1; color: #dfe7dc; font-size: 9px; font-weight: 700; }
 .contact-form label[for="contact-message"] { grid-column: 1 / -1; }
 .contact-form input, .contact-form textarea { width: 100%; border: 1px solid rgb(255 255 255 / 24%); border-radius: 2px; background: rgb(255 255 255 / 7%); color: white; outline: none; }
@@ -190,6 +191,8 @@ h1 em, h2 em { color: #668047; font-family: var(--serif); font-weight: 400; }
 .contact-form .button { grid-column: 1 / -1; justify-self: start; margin-top: 4px; }
 .button-light { background: var(--lime); color: var(--green-deep); }
 .contact-status { grid-column: 1 / -1; min-height: 16px; margin: 0; color: #dfe9d4; font-size: 10px; }
+.contact-email-draft { grid-column: 1 / -1; width: fit-content; color: var(--lime); font-size: 11px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.contact-note a { color: white; text-decoration: underline; text-underline-offset: 3px; }
 
 .site-footer { background: #102f29; color: #e7ece2; }
 .footer-main { min-height: 139px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }

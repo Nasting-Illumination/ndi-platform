@@ -39,7 +39,7 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 - Learning resource catalogue structure with three planned learning paths.
 - Digital product catalogue previews with descriptions and future price/download fields; no checkout or downloads are active.
 - Portfolio project cards with explicit development status.
-- Contact interface preview that validates demonstration enquiries locally without sending or storing data.
+- Contact form that prepares an email draft to the published NDI address. Visitors must review and send it in their email app; the website does not receive or store enquiries.
 - Privacy, website terms, and accessibility information pages.
 - Accessible mobile navigation, skip link, keyboard focus states, and reduced-motion support.
 - Account registration and sign-in are clearly marked **prototype only**. Forms do not send, save, authenticate, or retain information.
@@ -57,6 +57,6 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 
 - The account interface has no backend, authentication, or data storage.
 - `account-provider.js` defines a future Firebase-ready account boundary but intentionally performs no authentication.
-- No contact recipient or delivery workflow has been configured; the contact form remains a non-sending demonstration.
+- The email enquiry handoff depends on the visitor's configured email app; no server-side form delivery or support ticketing is configured.
 - The Learning Hub, downloadable products, and portfolio case studies are not yet published.
 - Service availability and outcomes are not guaranteed; discuss scope and details before making commitments.

@@ -50,10 +50,24 @@ accountForms.forEach((form) => {
 
 const contactForm = document.querySelector("#contact-form");
 if (contactForm) {
+  contactForm.hidden = false;
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    const formData = new FormData(contactForm);
+    const subject = "NDI website enquiry";
+    const body = [
+      `Name: ${formData.get("name")}`,
+      `Email: ${formData.get("email")}`,
+      "",
+      "Message:",
+      formData.get("message"),
+    ].join("\n");
+    const draftLink = contactForm.querySelector("#contact-email-draft");
+    draftLink.href = `mailto:nastingbise@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    draftLink.hidden = false;
     contactForm.querySelector(".contact-status").textContent =
-      "Demo only: your details were not sent or saved.";
+      "Email draft prepared. Review it in your email app and send when ready.";
+    draftLink.focus();
   });
 }
 
