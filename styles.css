@@ -136,6 +136,27 @@ h1 em, h2 em { color: #668047; font-family: var(--serif); font-weight: 400; }
 .sheet-front strong { color: var(--green); font: 400 32px/1.16 var(--serif); letter-spacing: -.04em; }
 .resource-spark { position: absolute; z-index: 2; top: 8%; right: 14%; color: #81965f; font-size: 48px; }
 .coming-soon-light { border-color: rgb(255 255 255 / 35%); color: #e0e8d9; }
+.learning-list { width: min(100%, 470px); justify-self: end; border-top: 1px solid rgb(23 75 64 / 18%); }
+.learning-list article { min-height: 94px; display: grid; grid-template-columns: 38px 1fr 24px; align-items: center; gap: 12px; border-bottom: 1px solid rgb(23 75 64 / 18%); }
+.learning-list article > span:first-child { color: #7a8d69; font-size: 9px; }
+.learning-list article > span:last-child { color: #6f8356; text-align: right; }
+.learning-list small { color: #7a8d69; font-size: 8px; letter-spacing: .13em; }
+.learning-list h3 { margin: 3px 0 0; font: 400 20px/1.2 var(--serif); }
+.product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.product-card { border: 1px solid var(--line); background: #fffefa; }
+.product-cover { height: 265px; display: flex; flex-direction: column; justify-content: space-between; padding: 22px; }
+.product-cover span, .product-cover i { color: rgb(23 75 64 / 72%); font-size: 8px; font-style: normal; font-weight: 700; letter-spacing: .12em; }
+.product-cover strong { color: var(--green); font: 400 34px/1.04 var(--serif); letter-spacing: -.04em; }
+.cover-one { background: #d4dcae; }
+.cover-two { background: #d7b887; }
+.cover-three { background: #bccbc3; }
+.product-info { padding: 20px; }
+.product-info > span { color: #7a867d; font-size: 8px; font-weight: 700; letter-spacing: .11em; }
+.product-info h3 { margin: 7px 0 7px; font: 400 21px/1.25 var(--serif); }
+.product-info p { min-height: 56px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.product-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid var(--line); }
+.product-footer strong { font-size: 11px; }
+.product-footer span { color: #788467; font-size: 9px; }
 
 .account { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: 12%; }
 .account-intro > p:not(.eyebrow) { max-width: 365px; margin: 20px 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
@@ -159,6 +180,16 @@ h1 em, h2 em { color: #668047; font-family: var(--serif); font-weight: 400; }
 .contact h2 { font-size: clamp(45px, 5.5vw, 70px); }
 .contact-copy p { color: #e1e8df; font: 400 21px/1.45 var(--serif); }
 .contact-copy .contact-note { margin-bottom: 20px; color: #b4c3b8; font: 400 12px/1.8 var(--sans); }
+.contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 12px; margin: 24px 0 12px; }
+.contact-form label { grid-column: span 1; color: #dfe7dc; font-size: 9px; font-weight: 700; }
+.contact-form label[for="contact-message"] { grid-column: 1 / -1; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid rgb(255 255 255 / 24%); border-radius: 2px; background: rgb(255 255 255 / 7%); color: white; outline: none; }
+.contact-form input { min-height: 42px; padding: 0 11px; }
+.contact-form textarea { grid-column: 1 / -1; resize: vertical; padding: 10px 11px; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: var(--lime); }
+.contact-form .button { grid-column: 1 / -1; justify-self: start; margin-top: 4px; }
+.button-light { background: var(--lime); color: var(--green-deep); }
+.contact-status { grid-column: 1 / -1; min-height: 16px; margin: 0; color: #dfe9d4; font-size: 10px; }
 
 .site-footer { background: #102f29; color: #e7ece2; }
 .footer-main { min-height: 139px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
@@ -232,6 +263,11 @@ h1 em, h2 em { color: #668047; font-family: var(--serif); font-weight: 400; }
   .resource-visual { min-height: 340px; }
   .resource-sheet { width: 210px; height: 275px; }
   .resource-spark { right: 10%; }
+  .learning-list { width: 100%; justify-self: start; }
+  .learning-list article { min-height: 88px; }
+  .product-grid { grid-template-columns: 1fr; }
+  .product-cover { height: 240px; }
+  .product-info p { min-height: unset; }
   .account { grid-template-columns: 1fr; gap: 32px; }
   .account-panel { padding: 23px 19px; }
   .contact-inner { grid-template-columns: 1fr; gap: 27px; }

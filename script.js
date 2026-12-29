@@ -46,4 +46,13 @@ accountForms.forEach((form) => {
   });
 });
 
+const contactForm = document.querySelector("#contact-form");
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    contactForm.querySelector(".contact-status").textContent =
+      "Demo only: your details were not sent or saved.";
+  });
+}
+
 document.querySelector("#current-year").textContent = new Date().getFullYear();

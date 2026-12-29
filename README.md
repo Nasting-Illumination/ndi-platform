@@ -32,6 +32,10 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 ## Published features
 
 - Responsive NDI introduction, About, Services, Projects, Learning Hub, Contact & Support, and Account sections.
+- Learning resource catalogue structure with three planned learning paths.
+- Digital product catalogue previews with descriptions and future price/download fields; no checkout or downloads are active.
+- Portfolio project cards with explicit development status.
+- Contact interface preview that validates demonstration enquiries locally without sending or storing data.
 - Accessible mobile navigation, skip link, keyboard focus states, and reduced-motion support.
 - Account registration and sign-in are clearly marked **prototype only**. Forms do not send, save, authenticate, or retain information.
 - Future project, resource, and contact functionality is explicitly identified as in development or **Coming Soon**.
@@ -47,6 +51,7 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 ## Roadmap and limitations
 
 - The account interface has no backend, authentication, or data storage.
+- `account-provider.js` defines a future Firebase-ready account boundary but intentionally performs no authentication.
 - Contact channels and support workflows have not yet been provided or connected.
 - The Learning Hub, downloadable products, and portfolio case studies are not yet published.
 - Service availability and outcomes are not guaranteed; discuss scope and details before making commitments.

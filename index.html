@@ -26,7 +26,8 @@
           <a href="#about">About</a>
           <a href="#services">Services</a>
           <a href="#work">Our work</a>
-          <a href="#resources">Resources</a>
+          <a href="#learning">Learning</a>
+          <a href="#products">Products</a>
           <a href="#contact">Contact</a>
           <a class="nav-account" href="#account">Account <span aria-hidden="true">↗</span></a>
         </nav>
@@ -110,7 +111,7 @@
               <span class="service-icon" aria-hidden="true">↗</span>
               <h3>Learning & resources</h3>
               <p>Find approachable guidance and practical tools for growing your skills and moving ideas forward.</p>
-              <a href="#resources" class="card-link">Explore the hub <span aria-hidden="true">↗</span></a>
+              <a href="#learning" class="card-link">Explore the hub <span aria-hidden="true">↗</span></a>
             </article>
           </div>
           <p class="service-note">Services are discussed individually. No outcomes or availability are guaranteed.</p>
@@ -137,19 +138,55 @@
         </div>
       </section>
 
-      <section class="resources section-pad" id="resources">
+      <section class="resources section-pad" id="learning">
         <div class="section-shell resources-inner">
           <div class="resource-copy">
             <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> THE LEARNING HUB</p>
             <h2>Small steps.<br><em>Real progress.</em></h2>
-            <p>We're developing practical guides and digital resources to help you turn ideas into action. The Learning Hub and digital product library are on their way.</p>
+            <p>Structured learning content is being prepared around planning, purposeful communication and practical digital skills.</p>
             <span class="coming-soon coming-soon-light">Learning Hub — Coming Soon</span>
           </div>
-          <div class="resource-visual" aria-hidden="true">
-            <div class="resource-sheet sheet-back"></div>
-            <div class="resource-sheet sheet-front"><span>NDI / FIELD NOTES</span><strong>Make room<br>for what's<br>possible.</strong><i>VOL. 001 &nbsp;—&nbsp; SOON</i></div>
-            <span class="resource-spark">✳</span>
+          <div class="learning-list" aria-label="Planned learning paths">
+            <article>
+              <span>01</span>
+              <div><small>FOUNDATION</small><h3>Purposeful Planning</h3></div>
+              <span aria-hidden="true">↗</span>
+            </article>
+            <article>
+              <span>02</span>
+              <div><small>PRACTICE</small><h3>Clear Digital Presence</h3></div>
+              <span aria-hidden="true">↗</span>
+            </article>
+            <article>
+              <span>03</span>
+              <div><small>PROGRESS</small><h3>Measure What Matters</h3></div>
+              <span aria-hidden="true">↗</span>
+            </article>
           </div>
+        </div>
+      </section>
+
+      <section class="products section-shell section-pad" id="products">
+        <div class="section-topline">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> DIGITAL PRODUCTS</p>
+            <h2>Tools for <em>intentional work.</em></h2>
+          </div>
+          <p class="section-aside">A catalogue preview for useful guides and templates. Downloads are not yet available.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-cover cover-one"><span>NDI / 001</span><strong>Purpose<br>Planning<br>Canvas</strong><i>GUIDE</i></div>
+            <div class="product-info"><span>WORKBOOK · DIGITAL PREVIEW</span><h3>Purpose Planning Canvas</h3><p>Clarify an idea, its audience and the next practical move.</p><div class="product-footer"><strong>Price TBC</strong><span>Coming soon</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-cover cover-two"><span>NDI / 002</span><strong>Project<br>Review<br>Kit</strong><i>TEMPLATE</i></div>
+            <div class="product-info"><span>TEMPLATE · DIGITAL PREVIEW</span><h3>Project Review Kit</h3><p>Reflect on progress, decisions and opportunities for improvement.</p><div class="product-footer"><strong>Price TBC</strong><span>Coming soon</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-cover cover-three"><span>NDI / 003</span><strong>Digital<br>Brief<br>Builder</strong><i>RESOURCE</i></div>
+            <div class="product-info"><span>WORKBOOK · DIGITAL PREVIEW</span><h3>Digital Brief Builder</h3><p>Turn an outline into a more structured digital project brief.</p><div class="product-footer"><strong>Price TBC</strong><span>Coming soon</span></div></div>
+          </article>
         </div>
       </section>
 
@@ -157,7 +194,7 @@
         <div class="account-intro">
           <p class="eyebrow"><span class="eyebrow-line"></span> YOUR SPACE AT NDI</p>
           <h2>A place to<br><em>begin.</em></h2>
-          <p>Account access is a prototype preview. Registration and sign-in are not connected to a backend and do not create or verify accounts.</p>
+          <p>Account access is a prototype preview. Registration and sign-in are not connected to a backend and do not create or verify accounts. The interface is being structured for a future Firebase Authentication provider without storing provider configuration or secrets in this page.</p>
           <span class="coming-soon">Prototype only · Coming Soon</span>
         </div>
         <div class="account-panel">
@@ -195,8 +232,18 @@
           </div>
           <div class="contact-copy">
             <p>Tell us what you're working toward. We welcome genuine opportunities, but we review the details before making commitments.</p>
-            <p class="contact-note">Direct contact channels and support services are being prepared. Please check back soon.</p>
-            <span class="coming-soon coming-soon-light">Contact & Support — Coming Soon</span>
+            <form class="contact-form" id="contact-form">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required>
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required>
+              <label for="contact-message">How can NDI help?</label>
+              <textarea id="contact-message" name="message" rows="4" required></textarea>
+              <button class="button button-light" type="submit">Prepare demo enquiry <span aria-hidden="true">↗</span></button>
+              <p class="contact-status" aria-live="polite"></p>
+            </form>
+            <p class="contact-note">This preview validates the interface only. It does not send or store enquiries.</p>
+            <span class="coming-soon coming-soon-light">Support integration — Coming Soon</span>
           </div>
         </div>
       </section>
