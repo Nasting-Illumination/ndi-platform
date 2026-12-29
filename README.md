@@ -6,7 +6,7 @@ Official website for Nasting Divine Illumination (NDI), built as a lightweight, 
 
 ## Website
 
-The site is published at <https://nastingbise-sys.github.io/ndi-platform/>. GitHub Pages deployment is managed by `.github/workflows/pages.yml` when changes are pushed to `main`, or when the workflow is manually run.
+The intended public URL is <https://nastingbise-sys.github.io/ndi-platform/>. GitHub Pages deployment is managed by `.github/workflows/pages.yml` when changes are pushed to `main`, or when the workflow is manually run. GitHub may require a maintainer to approve the initial workflow run in the repository's Actions tab before the first deployment.
 
 ## Project structure
 
