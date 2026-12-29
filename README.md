@@ -6,7 +6,7 @@ Official website for Nasting Divine Illumination (NDI), built as a lightweight, 
 
 ## Website
 
-The intended public URL is <https://nastingbise-sys.github.io/ndi-platform/>. GitHub Pages deployment is managed by `.github/workflows/pages.yml` when changes are pushed to `main`, or when the workflow is manually run. GitHub may require a maintainer to approve the initial workflow run in the repository's Actions tab before the first deployment.
+The intended public URL is <https://nastingbise-sys.github.io/ndi-platform/>. GitHub Pages deployment is managed by `.github/workflows/pages.yml` when changes are pushed to `main`, or when the workflow is manually run. Before the first deployment, a repository administrator must enable Pages in **Settings → Pages** and select **GitHub Actions** as the build and deployment source. GitHub may also require approval for the initial workflow run in the Actions tab.
 
 ## Project structure
 
@@ -42,7 +42,7 @@ Open <http://localhost:8000>. Alternatively, open `index.html` directly in a bro
 1. Edit the static files in this repository; keep asset references relative so project Pages URLs continue to work.
 2. Preview changes locally using the server command above.
 3. Push changes to `main`. The **Deploy NDI website to GitHub Pages** workflow publishes the site.
-4. Review the workflow run and the live site after deployment. The GitHub repository's Pages setting should use **GitHub Actions** as its build and deployment source.
+4. Review the workflow run and the live site after deployment. The repository's Pages setting must use **GitHub Actions** as its build and deployment source.
 
 ## Roadmap and limitations
 
